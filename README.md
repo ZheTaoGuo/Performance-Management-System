@@ -8,4 +8,4 @@ Performance tracking system that consolidates software development lifecycle cri
 
 ## Architecture Diagram
 
-![QR Code](/performance-tracking-system/public/QR_Code.png)
+![QR Code](/public/QR_Code.png)
